@@ -27,6 +27,7 @@ export type Database = {
           video_count: number | null
           view_count: number | null
         }
+        ComputedFields: never
         Insert: {
           channel_id: string
           channel_name: string
@@ -66,6 +67,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avg_views?: number | null
           channel_id: string
@@ -97,15 +99,16 @@ export type Database = {
           created_at: string
           id: string
           input_text: string | null
-          output_data: Json
+          output_data: NonNullable<Json>
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
           input_text?: string | null
-          output_data: Json
+          output_data: NonNullable<Json>
           type: string
           user_id: string
         }
@@ -113,7 +116,7 @@ export type Database = {
           created_at?: string
           id?: string
           input_text?: string | null
-          output_data?: Json
+          output_data?: NonNullable<Json>
           type?: string
           user_id?: string
         }
@@ -129,6 +132,7 @@ export type Database = {
           trend_direction: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           competition_score?: number | null
           id?: string
@@ -161,6 +165,7 @@ export type Database = {
           topic: string
           trend_probability: number
         }
+        ComputedFields: never
         Insert: {
           competition_score?: number | null
           created_at?: string
@@ -196,6 +201,7 @@ export type Database = {
           user_id: string
           youtube_channel_id: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -231,6 +237,7 @@ export type Database = {
           session_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           browser?: string
           city?: string | null
@@ -280,6 +287,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           aspect_ratio: string
           completed_seconds?: number
@@ -333,6 +341,7 @@ export type Database = {
           provider_denied: boolean
           status: number
         }
+        ComputedFields: never
         Insert: {
           id: string
           message: string
@@ -354,6 +363,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           balance?: number
           id?: string
@@ -377,6 +387,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action_type: string
           amount: number
@@ -414,6 +425,7 @@ export type Database = {
           video_count: number | null
           views_per_hour: number | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           comment_count?: number | null
@@ -458,6 +470,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -483,6 +496,7 @@ export type Database = {
           video_id: string
           view_count: number | null
         }
+        ComputedFields: never
         Insert: {
           channel_id?: string | null
           comment_count?: number | null
